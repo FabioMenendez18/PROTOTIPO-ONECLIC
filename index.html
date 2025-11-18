@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Oneclic Inmobiliaria | Inicio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Fuentes y Iconos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="inicio">
+  <!-- WhatsApp flotante (cambia el número) -->
+  <a href="https://wa.me/51999999999?text=Hola%20Oneclic%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n"
+     target="_blank"
+     class="whatsapp-float"
+     aria-label="Chat por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <header class="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <!-- Aquí luego reemplazas por tu logo (img) -->
+        <span class="logo-mark">OC</span>
+        <span class="logo-text">
+          <span class="logo-title">Oneclic</span>
+          <span class="logo-subtitle">Soluciones Inmobiliarias</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="propiedades.html" class="nav-link">Nuestras propiedades</a></li>
+          <li><a href="staff.html" class="nav-link">Nuestro staff</a></li>
+          <li><a href="contacto.html" class="nav-link nav-cta">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / PORTADA con carrusel -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-slider">
+      <div class="hero-slide active">
+        <div class="container hero-content reveal">
+          <h1>Encuentra tu próximo hogar con <span>Oneclic</span></h1>
+          <p>Asesoría inmobiliaria profesional, transparente y cercana para comprar, vender o alquilar con total confianza.</p>
+          <div class="hero-actions">
+            <a href="propiedades.html" class="btn btn-primary">Ver propiedades</a>
+            <a href="contacto.html" class="btn btn-outline">Hablar con un asesor</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="container hero-content reveal">
+          <h1>Invertir en bienes raíces nunca fue tan sencillo</h1>
+          <p>Proyectos seleccionados, análisis de rentabilidad y acompañamiento integral en cada decisión.</p>
+          <div class="hero-actions">
+            <a href="propiedades.html" class="btn btn-primary">Proyectos destacados</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="container hero-content reveal">
+          <h1>Tu tranquilidad es nuestra prioridad</h1>
+          <p>Procesos claros, documentación segura y un equipo legal especializado para respaldar tu inversión.</p>
+          <div class="hero-actions">
+            <a href="staff.html" class="btn btn-outline">Conoce nuestro equipo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-dots">
+      <button class="hero-dot active" data-slide="0"></button>
+      <button class="hero-dot" data-slide="1"></button>
+      <button class="hero-dot" data-slide="2"></button>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: Sobre Oneclic -->
+  <section class="section section-about reveal">
+    <div class="container section-grid">
+      <div>
+        <h2>Bienvenido a Oneclic Inmobiliaria</h2>
+        <p>
+          Esta es una maqueta de presentación de tu inmobiliaria. Aquí podrás reemplazar el texto 
+          por la historia, misión y propuesta de valor de <strong>Oneclic</strong>.
+        </p>
+        <p>
+          Habla sobre tu experiencia, zonas en las que trabajas, tipo de clientes que atiendes
+          y qué hace diferente a tu empresa frente a otras.
+        </p>
+        <div class="pill-group">
+          <span class="pill"><i class="fa-solid fa-shield-heart"></i> Confianza</span>
+          <span class="pill"><i class="fa-solid fa-handshake-angle"></i> Acompañamiento</span>
+          <span class="pill"><i class="fa-solid fa-map-location-dot"></i> Conocimiento local</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <h3>Datos clave (ejemplo)</h3>
+        <ul class="stats-list">
+          <li>
+            <span class="stat-number">+150</span>
+            <span class="stat-label">Operaciones concretadas</span>
+          </li>
+          <li>
+            <span class="stat-number">+10</span>
+            <span class="stat-label">Años de experiencia</span>
+          </li>
+          <li>
+            <span class="stat-number">+20</span>
+            <span class="stat-label">Proyectos activos</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: Propiedades destacadas -->
+  <section class="section section-highlight reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>Propiedades destacadas</h2>
+        <p>Ejemplos de inmuebles que luego podrás reemplazar por tus propiedades reales.</p>
+      </div>
+      <div class="properties-grid" id="featured-properties">
+        <!-- Las tarjetas destacadas se generan desde main.js (primeras 3) -->
+      </div>
+      <div class="section-footer">
+        <a href="propiedades.html" class="btn btn-primary">Ver todas las propiedades</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: Cómo trabajamos -->
+  <section class="section section-process reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>Un proceso claro de inicio a fin</h2>
+        <p>Reemplaza esta descripción por los pasos reales de tu servicio.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <h3>Asesoría inicial</h3>
+          <p>Describe cómo escuchan las necesidades del cliente y analizan opciones.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">02</span>
+          <h3>Búsqueda y selección</h3>
+          <p>Explica cómo seleccionan propiedades o proyectos que realmente encajan.</p>
+        </article>
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <h3>Cierre seguro</h3>
+          <p>Habla sobre el acompañamiento legal, firmas y entrega del inmueble.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN: Llamado a la acción -->
+  <section class="section section-cta reveal">
+    <div class="container cta-box">
+      <div>
+        <h2>¿Listo para dar el siguiente paso?</h2>
+        <p>Utiliza este espacio para invitar a tus clientes potenciales a contactarte.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="contacto.html" class="btn btn-primary">Contáctanos</a>
+        <a href="https://wa.me/51999999999?text=Hola%20Oneclic%2C%20quiero%20asesor%C3%ADa%20inmobiliaria"
+           target="_blank"
+           class="btn btn-outline">
+          <i class="fab fa-whatsapp"></i> WhatsApp directo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-mark">OC</span>
+          <span class="logo-text">
+            <span class="logo-title">Oneclic</span>
+            <span class="logo-subtitle">Soluciones Inmobiliarias</span>
+          </span>
+        </div>
+        <p class="footer-text">
+          Aquí puedes incluir una breve descripción de la empresa, zonas de trabajo y un mensaje de confianza.
+        </p>
+      </div>
+      <div>
+        <h4>Enlaces rápidos</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Nuestras propiedades</a></li>
+          <li><a href="staff.html">Nuestro staff</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> Dirección de ejemplo, Ciudad</li>
+          <li><i class="fa-solid fa-phone"></i> +51 999 999 999</li>
+          <li><i class="fa-solid fa-envelope"></i> contacto@oneclic.pe</li>
+        </ul>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© <span id="year"></span> Oneclic Inmobiliaria. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

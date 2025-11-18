@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Oneclic Inmobiliaria | Detalle de propiedad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="propiedad">
+  <a href="https://wa.me/51999999999?text=Hola%20Oneclic%2C%20quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20una%20propiedad"
+     target="_blank"
+     class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <header class="main-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">OC</span>
+        <span class="logo-text">
+          <span class="logo-title">Oneclic</span>
+          <span class="logo-subtitle">Soluciones Inmobiliarias</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="propiedades.html" class="nav-link">Nuestras propiedades</a></li>
+          <li><a href="staff.html" class="nav-link">Nuestro staff</a></li>
+          <li><a href="contacto.html" class="nav-link nav-cta">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Contenido de detalle -->
+  <main class="section reveal">
+    <div class="container property-detail" id="property-detail">
+      <!-- Aquí main.js inserta todo el contenido de la propiedad -->
+      <p>Cargando propiedad...</p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo footer-logo">
+          <span class="logo-mark">OC</span>
+          <span class="logo-text">
+            <span class="logo-title">Oneclic</span>
+            <span class="logo-subtitle">Soluciones Inmobiliarias</span>
+          </span>
+        </div>
+        <p class="footer-text">
+          Breve descripción de la empresa para el pie de página.
+        </p>
+      </div>
+      <div>
+        <h4>Enlaces rápidos</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="propiedades.html">Nuestras propiedades</a></li>
+          <li><a href="staff.html">Nuestro staff</a></li>
+          <li><a href="contacto.html">Contáctanos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> Dirección de ejemplo, Ciudad</li>
+          <li><i class="fa-solid fa-phone"></i> +51 999 999 999</li>
+          <li><i class="fa-solid fa-envelope"></i> contacto@oneclic.pe</li>
+        </ul>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>© <span id="year"></span> Oneclic Inmobiliaria. Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
